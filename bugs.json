@@ -1,0 +1,1067 @@
+{
+  "undefined": {
+    "undefined": {
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Animated": {
+    "0.85.0-rc.0": {
+      "description": " Fixed TypeError when serializing arbitrary transform operation ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.84.0": {
+      "description": " Nullcheck result of getAnimatedNode in NativeAnimatedNodesManager",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.83.0": {
+      "description": " Fix array type parsing in `DynamicEventPayload",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.77.0": {
+      "description": "** Fix buttons becoming unresponsive when transform is animated ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.76.0": {
+      "description": "** Realign the shadow tree and the native tree when the user finishes interacting with the app. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.75.0": {
+      "description": "** Fixed memoization for components wrapped with createAnimatedComponent ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Babel": {
+    "0.85.0-rc.0": {
+      "description": " Fix Babel transformer changing `BABEL_ENV` as a side effect ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.83.0": {
+      "description": " Invalidate transform cache when `react-native/babel-preset` is Update ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Build": {
+    "0.85.0-rc.0": {
+      "description": " Fix test build breaks after GoogleTest update ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.84.0": {
+      "description": " Fixed an `ENOENT` exception when a dependency does not export `package.json`, and your repo is set up as a monorepo using pnpm ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.83.3": {
+      "description": " [0.83] Fix rncore tarball extraction for EdenFS compatibility ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.83.0": {
+      "description": " Fixed `hermes-compiler` not being resolved correctly when your repo is set up as a monorepo using pnpm ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.82.0": {
+      "description": "** Fixed babel plugin validation error when coverage instrumentation is enabled ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "CI": {
+    "0.85.0-rc.0": {
+      "description": " Typo on maestro ios gh action for jdk step ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Image": {
+    "0.85.0-rc.0": {
+      "description": " When using Image with a `uri`, `width` and `height` the default dimensions were being lost ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.83.0": {
+      "description": " `ResizeMethod` was not propagated correctly on Android with Props 2.0 ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.77.0": {
+      "description": "** Passed height and width as native props to support cases where source is an array. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "LogBox": {
+    "0.85.0-rc.0": {
+      "description": " Fix TypeError in LogBoxInspectorReactFrames on Windows/macOS ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.83.0": {
+      "description": " Fixing an issue with the error LogBox formatting on windows causing text to wrap ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.81.0": {
+      "description": "** Remove LogBox patch, de-duplicating errors ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "React Native DevTools": {
+    "0.85.0-rc.0": {
+      "description": " Send network events to all CDP clients with the Network domain enabled ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.84.0": {
+      "description": " Fix empty screen for RNDT Network and Performance panels ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Runtime": {
+    "0.85.0-rc.0": {
+      "description": " Fixed crash in `cloneMultiple` when families have no path to root ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.83.0": {
+      "description": " [ReactCxxPlatform] Don't crash on reload ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.80.0": {
+      "description": "** Align timer IDs and timer function argument error handling with web standards. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.79.4": {
+      "description": "** Disabling `updateRuntimeShadowNodeReferencesOnCommit` by default. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.79.3": {
+      "description": "** Align timer IDs and timer function argument error handling with web standards. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.78.3": {
+      "description": "** Align timer IDs and timer function argument error handling with web standards. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "TextInput": {
+    "0.85.0-rc.0": {
+      "description": " Fixed isFocused false positive ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.76.0": {
+      "description": "** Fixed fontWeight number value error for text optimized ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.75.0": {
+      "description": "//github.com/facebook/react-native/commit/15f27bc299a0d1e6a5dec81efb594f54039120a7) by [@NickGerleman]",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Yoga": {
+    "0.85.0-rc.0": {
+      "description": " Fix CQS signal modernize-use-designated-initializers in xplat/yoga/yoga/algorithm ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.83.0": {
+      "description": " Update copyright headers ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.81.0": {
+      "description": "** Fixed nodes with `display",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "CLI": {
+    "0.84.0": {
+      "description": " Fixed missing dependency breaking `react-native config` in pnpm setups ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.77.2": {
+      "description": "** Fix registering of `start` and `bundle` commands with community CLI and isolated node_modules. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Codegen": {
+    "0.84.0": {
+      "description": " Hash generation includes `declare const` types in API snapshot ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.83.0": {
+      "description": " Ensure codegen CLI supports unspecified `--outputPath` argument and respects `codegenConfig.outputDir` configurations ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.82.0": {
+      "description": "** Help Codegen find library's package.json if some libraries using `exports` field in their package.json file and the `./package.json` subpath is not explicitly defined ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.81.6": {
+      "description": " Update `generate-artifacts-executor` script to account for optional output path ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.80.3": {
+      "description": " Fix missing dependencies ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.80.0": {
+      "description": "** Fixed codegen breaking when a subset of `modulesConformingToProtocol` fields was specified or when the value was string ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.79.6": {
+      "description": "** Add missing Babel dependencies ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.79.4": {
+      "description": "** Backports fix",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.79.2": {
+      "description": "** Fix codegen ImageSource require ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.79.0": {
+      "description": "** Fix codegen to avoid the creation of `<appName>,` folders ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.77.0": {
+      "description": "** Skip hidden folders when looking for third party components. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "JavaScript API": {
+    "0.84.0": {
+      "description": " Fixed URLSearchParams duplicate issue. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "StyleSheet": {
+    "0.84.0": {
+      "description": " `color` and `blurRadius` of BoxShadowValue mistakenly swapped ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.80.0": {
+      "description": "** Wrong `borderBottomEndRadius` on RTL ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Appearance": {
+    "0.83.2": {
+      "description": " Fix color scheme in appearance state after setting it to unspecified ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.77.0": {
+      "description": "** Fix `Appearance.setColorScheme",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.76.7": {
+      "description": "** Fix `Appearance.setColorScheme",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Assets": {
+    "0.83.2": {
+      "description": " Handle `unstable_path` query param in asset URLs ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.81.6": {
+      "description": " Handle `unstable_path` query param in asset URLs ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Networking": {
+    "0.83.2": {
+      "description": " Fix incorrect `fetch",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.75.0": {
+      "description": "//github.com/facebook/react-native/commit/c647950e5e78f1bcd110111067b21daa44e4d464) by [@huzhanbo1996]",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Events": {
+    "0.83.0": {
+      "description": " Allow `EventEmitter`s to be optional ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Fast Refresh": {
+    "0.83.0": {
+      "description": " Only remove the Fast Refresh \"Refreshing...\" toast when all bundles being loaded finished loading ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "FlatList": {
+    "0.83.0": {
+      "description": " The `ItemSeparatorComponent` prop on list components now accepts a React element as well as a component function ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.77.0": {
+      "description": "** Fixed accuracy of FlatList estimations to determine what elements are visible in the rendering window. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.75.0": {
+      "description": "** Fix clicking items on the inverted FlatList on the new architecture ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Renderer": {
+    "0.83.0": {
+      "description": " Fix 9-element ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "TypeScript": {
+    "0.83.0": {
+      "description": " TypeScript types of `positions` in `GradientValue` ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.80.0": {
+      "description": "** Reference `global.d.ts` using `path` so they can be resolved by TSC ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.77.0": {
+      "description": "//github.com/facebook/react-native/commit/758892a7d89cc1e316984f8f522738021410f530) by [@nianxiongdi]",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.75.3": {
+      "description": "** Allow readonly array type for transform property ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Accessibility": {
+    "0.82.0": {
+      "description": "** `aria-hidden` support for `Text`, non-editable `TextInput` and `Image` ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.81.1": {
+      "description": "** fix `aria-label` on `TextInput` ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Casting": {
+    "0.82.0": {
+      "description": "** Casting rawValue to int was incorrectly truncating ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Hermes": {
+    "0.82.0": {
+      "description": "** Change leftover references to `hermes.framework` to `hermesvm.framework` ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.77.0": {
+      "description": "** Hermes",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.76.2": {
+      "description": "//github.com/facebook/react-native/commit/94d4bfd7c80ba0d55adbff656441b55d59055bcc) by [@blakef]",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Hermes V1": {
+    "0.82.0": {
+      "description": "** Fixed coordinates for Hermes V1 artifacts ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Performance Panel": {
+    "0.82.0": {
+      "description": "** Add default cases to switch statements in headers ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "ReactCommon": {
+    "0.82.0": {
+      "description": "** Fixed Type Conversion Error in CSSHexColor ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "TestCallInvoker": {
+    "0.82.0": {
+      "description": "** Fix memory leak in TestCallInvoker ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Infra": {
+    "0.81.1": {
+      "description": "** Add missing Babel dependencies ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "APIs": {
+    "0.81.0": {
+      "description": "** Renamed argument names in the `onContentSizeChange` callback's type definition ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "BindingsInstallerHolder": {
+    "0.81.0": {
+      "description": "** Fixed deprecation message for `BindingsInstallerHolder` ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "C++": {
+    "0.81.0": {
+      "description": "** Fix clang tidy for react-native ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.80.0": {
+      "description": "** Add explicit `folly/dynamic.h` include where it is actually used ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.79.0": {
+      "description": "** Add explicit casts for pointerIds for PointerEvents in NativeDOM ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.78.0": {
+      "description": "** `JSBigFileString` fails for non-zero offset arguments ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.77.0": {
+      "description": "//github.com/facebook/react-native/commit/13db1cb88bdd454cf19be358d6f0cd62f5a6d0cc) by [@marlenecota]",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Color APIs": {
+    "0.81.0": {
+      "description": "** Fix incorrect flattening / non-rendering of views with `backgroundColor` set to `rgba",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Fantom": {
+    "0.81.0": {
+      "description": "** Support viewport offsets for Fantom root and fix `getBoundingClientRect` to respect viewport offsets ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.78.0": {
+      "description": "** Fix a bug when fantom tests could not be run in parallel, e.g. in a stress-test. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "IntersectionObserver": {
+    "0.81.0": {
+      "description": "** Fix potential leak inside `IntersectionObserver` ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "ScrollView": {
+    "0.81.0": {
+      "description": "** Expose `ScrollView.getNativeScrollRef` on the type definition to allow accessing the underlying `HostInstance`. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Typescript": {
+    "0.81.0": {
+      "description": "** Devtools TS Types ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.79.3": {
+      "description": "** Reference `global.d.ts` using path not types so they can be resolved by TSC ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "jest": {
+    "0.80.1": {
+      "description": "** Fix missing RefreshControlMock source in Jest preset ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.75.0": {
+      "description": "** Fix jest setup for Image methods ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Alert": {
+    "0.80.0": {
+      "description": "** Add missing type variation `{login",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "CompatCheck": {
+    "0.80.0": {
+      "description": "** Allow union changes when the new element is in the middle of the union ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "DevSupport": {
+    "0.80.0": {
+      "description": "** Made `DevServerHelper` and its method open so that they can be overridden. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Kotlin": {
+    "0.80.0": {
+      "description": "** Made function `removeView` open in Kotlin class ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "NewAppScreen": {
+    "0.80.0": {
+      "description": "** Fix Networking URL in New app screen ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "PullToRefresh": {
+    "0.80.0": {
+      "description": "** Fixed crash in RCTPullToRefreshViewComponentView#updateProps ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Switch": {
+    "0.80.0": {
+      "description": "** Fixed switches correctly reverting to controlled state ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Text": {
+    "0.80.0": {
+      "description": "** Fixed text not updating correctly after changing font scale in settings ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.78.0": {
+      "description": "** Fix `maxFontSizeMultiplier` prop on `Text` and `TextInput` components in Fabric / New Architecture ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.77.0": {
+      "description": "** TextTransform",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.76.7": {
+      "description": "//github.com/facebook/react-native/commit/ea49d4d1b01107a5ecbbbd4904f1d935e51d6b32) by [@RickardZrinski]",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "TurboModules": {
+    "0.80.0": {
+      "description": "** Throw ParsingException when ReactModule doesn't conform to TurboModule invariants ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "VirtualizeSectionList": {
+    "0.80.0": {
+      "description": "** Fix VirtualizeSectionList generic arguments ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "VirtualizedList": {
+    "0.80.0": {
+      "description": "** Skip cloning `Fragments` in `ListEmptyComponent` to avoid onLayout warning ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.77.0": {
+      "description": "//github.com/facebook/react-native/commit/62b7396bf45c04bd47e74fe4c1e5b5e59918244d) by [@NickGerleman]",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Flow": {
+    "0.79.5": {
+      "description": "** Publish top-level Flow types for `react-native` ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.79.4": {
+      "description": "** Publish top-level Flow types for `react-native` ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Blob": {
+    "0.79.2": {
+      "description": "** Make sure that URLs are parsed following the node specs ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "DevX": {
+    "0.79.0": {
+      "description": "** FindNodeAtPoint now considers overflow area of the parent node ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.76.8": {
+      "description": "** Disconnections of DevTools when the network is under significant strain. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "JS": {
+    "0.79.0": {
+      "description": "** Fix registering of `start` and `bundle` commands with community CLI and isolated node_modules. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.77.0": {
+      "description": "** Do not discard props in the patch when they are not null while using `useNativeProps` ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.76.8": {
+      "description": "** Fix `react-native-community/cli-platform-*` packages not being found in monorepos ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "DevTools": {
+    "0.78.3": {
+      "description": " Temporarily disable eager evaluation and live expressions in the console tab ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.78.1": {
+      "description": "** Fix disconnections of DevTools when the network is under significant strain ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.77.2": {
+      "description": "** Fix disconnections of DevTools when the network is under significant strain. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "InteropLayer": {
+    "0.78.3": {
+      "description": "** Fixed adding child views to a native view using the interop layer ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Deps": {
+    "0.78.1": {
+      "description": "** community-cli-plugin",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.78.0": {
+      "description": "** Add missing `invariant` dependency ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Animations": {
+    "0.78.0": {
+      "description": "** Fix buttons becoming unresponsive when transform is animated ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Config": {
+    "0.78.0": {
+      "description": "** Disable `react-in-jsx-scope` rule in eslint config ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Logging": {
+    "0.78.0": {
+      "description": "** Modified `console.table` to avoid mutating the received argument. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Timers": {
+    "0.77.3": {
+      "description": " Align timer IDs and timer function argument error handling with web standards. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Metro": {
+    "0.77.2": {
+      "description": "** Bump minimum Metro to 0.81.3, fix \"_interopRequireDefault is not a function\" with enablePackageExports ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Dev-Middleware": {
+    "0.77.1": {
+      "description": "** Add missing `invariant` dependency ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.77.0": {
+      "description": "** Regex-escape IP addresses in urlRegex replacements ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "style": {
+    "0.77.1": {
+      "description": "** Respect `maxFontSizeMultiplier` prop on `Text` and `TextInput` components in New Architecture ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.77.0": {
+      "description": "** Fix for nodes with `display",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.76.0": {
+      "description": "** Linear gradient color stop spec. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Dev-middleware": {
+    "0.77.0": {
+      "description": "** Remove URL.canParse, restore compat with Node < 18.17 ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Error Handling": {
+    "0.77.0": {
+      "description": "** Improved error message when no view config is found. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.76.2": {
+      "description": "//github.com/facebook/react-native/commit/dac6d508afd0f919943d8053330d6314201319c3) by [@cipolleschi]",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "FormData": {
+    "0.77.0": {
+      "description": "** Remove non compliant `filename*` attribute in a FormData `content-disposition` header ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.76.8": {
+      "description": "** Remove non compliant `filename*` attribute in a FormData `content-disposition` header ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.75.5": {
+      "description": "** fix",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "graphics": {
+    "0.77.0": {
+      "description": "** Linear gradient start and end point algorithm. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "infra": {
+    "0.77.0": {
+      "description": "** Fix \"punycode is deprecated\" warning by replacing `node-fetch` with native `fetch` ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.76.2": {
+      "description": "//github.com/facebook/react-native/commit/0def73d1a6e398d451585032ea1213f96d84fe9c) by [@tido64]",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.76.0": {
+      "description": "** Fix Platform.constants.reactNativeVersion type ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.75.0": {
+      "description": "** Replace deprecated babel-plugin libraries to fix deprecation warnings on installation ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "KeyboardAvoidingView": {
+    "0.77.0": {
+      "description": "** Accessing KeyboardAvoidingEvent event in onLayout handler ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "KeyboardAvoidingview": {
+    "0.77.0": {
+      "description": "**  Fix KeyboardAvoidingView not aware of the keyboard closing it is unmounted ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "layout": {
+    "0.77.0": {
+      "description": "** Fix TextMeasureCacheKey Throwing Out Some LayoutConstraints ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.76.6": {
+      "description": "** Fix TextMeasureCacheKey Throwing Out Some LayoutConstraints ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.76.0": {
+      "description": "** Fix handling 'auto' checks in absolute layout ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.75.0": {
+      "description": "** Fixup margin",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Modal": {
+    "0.77.0": {
+      "description": "** Rename overlayColor prop in Modal to backdropColor ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Native Modules": {
+    "0.77.0": {
+      "description": "** TurboModule",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "PointerEvents": {
+    "0.77.0": {
+      "description": "** Fixed issue with W3C PointerEvents tests ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "ReactNativeDevTools": {
+    "0.77.0": {
+      "description": "** Fix fetching sources and source maps when the dev-server is remote and not tunnelled via the same port+protocol. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "runtime": {
+    "0.77.0": {
+      "description": "** Fix setImmediate/clearTimeout mismatch in NativeAnimatedHelper that could clear an unrelated setTimeout. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.76.0": {
+      "description": "** Undo breaking change on UIManager eventDispatcher accessor ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.75.0": {
+      "description": "** New architecture timer methods now return integers instead of an opaque object. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "tracing": {
+    "0.77.0": {
+      "description": "** `PerformanceEntryReporter",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "codegen": {
+    "0.76.0": {
+      "description": "** Fix codegen failing in a pnpm monorepo because of missing `yargs` ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.75.2": {
+      "description": "** scripts require `yargs` ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.75.0": {
+      "description": "** Fixes enum codegen value cases ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "c++": {
+    "0.76.0": {
+      "description": "** Change RawPropsParser logs from ERROR level to WARNING ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    },
+    "0.75.0": {
+      "description": "** Avoid ShadowTreeRegistry",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "devtools": {
+    "0.76.0": {
+      "description": "//github.com/facebook/react-native/commit/eeb6122f390d355191182eaee6cf126468e7b4d4) by [@byCedric]",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "error reporting": {
+    "0.76.0": {
+      "description": "//github.com/facebook/react-native/commit/6047f9cc09a7a86b79084a3ff1b4303c4583d2ce) by [@huntie]",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "flow": {
+    "0.76.0": {
+      "description": "** Fix parsing of modern Flow syntax when `transformer.hermesParser = false` is configured in Metro config ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "js": {
+    "0.76.0": {
+      "description": "** Fixes findNodeAtPoint when views were inverted ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Scrollview": {
+    "0.76.0": {
+      "description": "** Make ScrollView compatible with React 19 ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "SectionList": {
+    "0.76.0": {
+      "description": "** Loosen SectionList `renderItem` required return type ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "typescript": {
+    "0.76.0": {
+      "description": "** Add missing `submitBehavior` prop and mark `blurOnSubmit` prop as deprecated in Typescript declaration file of `TextInput` ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Button": {
+    "0.75.0": {
+      "description": "** Adds forwardRef call to new functional component implementation of Button control. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "Touchable": {
+    "0.75.0": {
+      "description": "** Fixed inconsistency in TouchableX component disabled / focusable behavior ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "cli": {
+    "0.75.0": {
+      "description": "** Fix version checker not considering nightlies ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "debugger": {
+    "0.75.0": {
+      "description": "** Inspector proxy",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  },
+  "error handling": {
+    "0.75.0": {
+      "description": "** Support hermes component stacks with missing source info. ",
+      "platform": "both",
+      "fix": "upgrade to latest"
+    }
+  }
+}
