@@ -6,6 +6,8 @@ Run it inside any React Native project to get real-time analysis of your code, d
 
 ---
 
+![rnassist scan output](https://raw.githubusercontent.com/adityasingh-ops/rnassist/main/assets/scan.png)
+
 ## How It Works
 
 ```
@@ -30,7 +32,6 @@ Prints a specific, actionable report in your terminal
 - Node.js 18+
 - A React Native or Expo project
 - Metro bundler running (`npx expo start` or `npx react-native start`)
-- A Gemini API key (free at [aistudio.google.com](https://aistudio.google.com))
 
 ---
 
@@ -38,20 +39,6 @@ Prints a specific, actionable report in your terminal
 
 ```bash
 npm install -g rnassist
-```
-
----
-
-## Setup
-
-Create a `.env` file inside the `rnassist` package folder:
-
-```bash
-# Find the package location
-npm root -g
-
-# Create the .env file there
-echo "GOOGLE_API_KEY=your_api_key_here" > $(npm root -g)/rnassist/.env
 ```
 
 ---
