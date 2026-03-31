@@ -1,11 +1,21 @@
 require('dotenv').config({ path: require('path').join(__dirname, '.env'), quiet: true })
 const { GoogleGenerativeAI } = require("@google/generative-ai")
 const { getMetrics } = require("./metro");
+const { default: chalk } = require("chalk");
 
-const ai = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
+const API_KEY = process.env.GEMINI_API_KEY;
 
+if (!API_KEY) {
+  console.error(chalk.red('❌ GEMINI_API_KEY not found!'));
+  console.log(chalk.yellow('\nPlease set your Gemini API key:'));
+  console.log(chalk.cyan('  export GEMINI_API_KEY="your-api-key-here"'));
+  console.log(chalk.gray('\nOr add it to your shell profile (~/.bashrc, ~/.zshrc):'));
+  console.log(chalk.cyan('  echo \'export GEMINI_API_KEY="your-key"\' >> ~/.zshrc'));
+  console.log(chalk.gray('\nGet a free API key at: https://aistudio.google.com/app/apikey\n'));
+  process.exit(1);
+}
 
-
+const ai = new GoogleGenerativeAI(API_KEY);
 async function llmService(files, bugs,dep, bugJson, que) {
   const metricsData = getMetrics();
   const userVersion = dep['react-native'];

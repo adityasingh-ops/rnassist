@@ -1,8 +1,7 @@
-const path = require('path');
+const path = require('path'); 
 const { filteredDependencies } = require('./bugs');
 const fs = require('fs').promises;
 const WebSocket = require('ws');
-
 function getMetroLogs() {
   return new Promise((resolve) => {
     const ws = new WebSocket('ws://localhost:8081/events');

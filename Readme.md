@@ -43,6 +43,31 @@ npm install -g rnassist
 
 ---
 
+## Setup
+
+You need a free Gemini API key to use rnassist:
+
+1. Get your API key: [https://aistudio.google.com/app/apikey](https://aistudio.google.com/app/apikey)
+2. Set it as an environment variable:
+
+```bash
+export GEMINI_API_KEY="your-api-key-here"
+```
+
+**To make it permanent**, add it to your shell profile:
+
+```bash
+# For Zsh (macOS default)
+echo 'export GEMINI_API_KEY="your-key"' >> ~/.zshrc
+source ~/.zshrc
+
+# For Bash
+echo 'export GEMINI_API_KEY="your-key"' >> ~/.bashrc
+source ~/.bashrc
+```
+
+---
+
 ## Usage
 
 Navigate to your React Native project root, then run:

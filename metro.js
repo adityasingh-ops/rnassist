@@ -11,9 +11,13 @@ function getDebuggerUrl() {
         if (list.length > 0) {
           resolve(list[0].webSocketDebuggerUrl);
         } else {
-          reject(new Error("No devices found"));
+          console.log("No devices found. Make sure your app is running on iOS or Android, not web.");
+          process.exit(1);
         }
       });
+    }).on('error', () => {
+      console.log("Metro is not running. Start your app first with 'npx expo start' or 'npx react-native start'");
+      process.exit(1);
     });
   });
 }
@@ -29,7 +33,6 @@ async function connectMetro() {
   const ws = new WebSocket(url);
 
   ws.on("open", () => {
-
     ws.send(
       JSON.stringify({
         id: 1,
@@ -109,8 +112,8 @@ async function connectMetro() {
 
   process.stdin.resume();
 }
-function getMetrics(){
-  return {logs, error, network}
+function getMetrics() {
+  return { logs, error, network };
 }
 
-module.exports = {getMetrics, connectMetro};
+module.exports = { getMetrics, connectMetro };

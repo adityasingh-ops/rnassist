@@ -46,7 +46,7 @@ async function scrapping() {
       objectFormat.push({
         version: item.versionNumber,
         component: component,
-        description: description,
+        description: description,      
       });
     }
   }
